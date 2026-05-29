@@ -1,0 +1,6 @@
+{
+  "name": "Trip Splitter",
+  "description": "An offline-first, intuitive trip expense splitter and logger. Supports multi-person logging, detailed categories, smart group split calculations, useless expense trackers, and offline travel currency conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
